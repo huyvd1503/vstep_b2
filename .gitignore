@@ -1,0 +1,7 @@
+# Tài liệu của người khác và file nặng
+*.pdf
+*.mp3
+*.m4a
+*.wav
+*.mp4
+~$*
