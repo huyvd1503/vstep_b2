@@ -3,6 +3,7 @@
 Từ B1 cũ lên B2 trong 24 tuần (28/12/2026 – 13/6/2027), khoảng 7 giờ/tuần.
 
 - [Lộ trình 24 tuần](lo_trinh_24_tuan.md)
+- [Cách làm hiệu quả từng kỹ năng](cach_lam_hieu_qua.md)
 - [Tuần 1: chẩn đoán 4 kỹ năng](tuan_01/README.md)
 - [Sổ lỗi](so_loi.md)
 - [Cụm từ đã học](cum_tu.md)

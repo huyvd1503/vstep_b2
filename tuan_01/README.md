@@ -1,5 +1,7 @@
 # Tuần 1 (28/12/2026 – 3/1/2027): chẩn đoán
 
+Trước khi chữa bài, xem [cách làm hiệu quả](../cach_lam_hieu_qua.md).
+
 - [ ] Thứ Hai 28/12: [Đọc 40 câu, 60 phút](01_doc.md)
 - [ ] Thứ Ba 29/12: [Chữa bài đọc](01_doc.md#chữa-bài-thứ-ba)
 - [ ] Thứ Tư 30/12: [Nghe 35 câu](02_nghe.md)
