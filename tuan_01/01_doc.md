@@ -32,6 +32,8 @@ Ba lỗi hay gặp nhất:
 2. `VOC` (4 câu): chọn nghĩa quen hoặc đoán, chưa thay thử vào câu.
 3. `INFER` (3 câu): chọn ý bài không nói hoặc nói ngược.
 
+**Bổ sung 29/12:** người học cho biết nhiều câu không dịch được nên chọn hên xui. Vì vậy nguyên nhân gốc có thể là từ vựng và hiểu câu; 18/40 có thể gồm cả câu đoán trúng.
+
 Còn lại: `REF` 2 câu, `MAIN` 1 câu. Mã lỗi do Claude phỏng đoán từ đáp án, sửa lại nếu lý do thật khác (ví dụ `TIME`).
 
 Làm lại câu 35–40 ngày 29/12 (không bấm giờ): D D A D B D → **1/6**, chỉ đúng câu 38. Cần luyện hiểu ý từng đoạn trước khi ghép.
