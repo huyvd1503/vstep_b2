@@ -12,3 +12,4 @@ Làm lại mỗi lỗi sau 1, 3 và 7 ngày.
 | 29/12 | Đọc | 14, 25 | REF | Chọn danh từ có vẻ gần, không thử lại | Thay từng đáp án vào câu, đọc xem có nghĩa không | |
 | 29/12 | Đọc | 4, 13, 18, 26 | VOC | Không biết nghĩa trong ngữ cảnh | Học 4 từ trong sổ cụm từ; thay thử vào câu | |
 | 29/12 | Đọc | 8, 10 | INFER | Chọn ý bài không nói hoặc gán nhầm đối tượng | Phải chỉ ra được câu chứng minh mới chọn | |
+| 29/12 | Đọc | Dịch câu | VOC | Hiểu *ought to* thành "có thể", *ask for* thành "hỏi về" | *ought to* = nên; *ask for* = xin, đòi | |

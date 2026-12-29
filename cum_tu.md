@@ -18,3 +18,5 @@
 | 29/12 | ought to = should | nên | |
 | 29/12 | find out for oneself | tự mình tìm hiểu | |
 | 29/12 | the regularity of | mức độ đều đặn của | |
+| 29/12 | ask for something | xin, đòi cái gì (khác *ask about* = hỏi về) | |
+| 29/12 | their own + danh từ | … của riêng mình | |
