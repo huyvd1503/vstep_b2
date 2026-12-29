@@ -34,6 +34,8 @@ Ba lỗi hay gặp nhất:
 
 Còn lại: `REF` 2 câu, `MAIN` 1 câu. Mã lỗi do Claude phỏng đoán từ đáp án, sửa lại nếu lý do thật khác (ví dụ `TIME`).
 
+Làm lại câu 35–40 ngày 29/12 (không bấm giờ): D D A D B D → **1/6**, chỉ đúng câu 38. Cần luyện hiểu ý từng đoạn trước khi ghép.
+
 | Câu | Chọn | Đúng | Mã lỗi | Vì sao |
 |---|---|---|---|---|
 | 2 | A | D | `INFER` | Câu này nói đi học làm gián đoạn việc học, tức là học diễn ra cả đời. A nói chuyện đổi trường, bài không nhắc. |
