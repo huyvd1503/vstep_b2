@@ -36,6 +36,8 @@ Còn lại: `REF` 2 câu, `MAIN` 1 câu. Mã lỗi do Claude phỏng đoán từ
 
 Làm lại câu 35–40 ngày 29/12 (không bấm giờ): D D A D B D → **1/6**, chỉ đúng câu 38. Cần luyện hiểu ý từng đoạn trước khi ghép.
 
+Làm lại 5 câu sai sau khi được giải thích câu hỏi bằng tiếng Việt: A A C C B → **3/5** (đúng 35, 36, 40; sai 37, 39, đều chọn đoạn C).
+
 | Câu | Chọn | Đúng | Mã lỗi | Vì sao |
 |---|---|---|---|---|
 | 2 | A | D | `INFER` | Câu này nói đi học làm gián đoạn việc học, tức là học diễn ra cả đời. A nói chuyện đổi trường, bài không nhắc. |
