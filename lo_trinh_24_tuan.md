@@ -79,7 +79,7 @@ Ký hiệu #1, #22… là số thứ tự đề trong sách 30 đề viết lu�
 
 | Mốc | Đọc /40 | Nghe /35 | Viết /10 | Nói /10 | Mục tiêu |
 |---|---|---|---|---|---|
-| Tuần 1 | | | | | Biết điểm xuất phát |
+| Tuần 1 | 18 | | | | Biết điểm xuất phát |
 | Tuần 8 | | | – | – | Đọc 20+, nghe 17+ |
 | Tuần 12 | – | – | | | Viết đủ 2 bài trong 60 phút, nói hết 3 phần |
 | Tuần 16 | | | | | Trung bình 5,5+ |

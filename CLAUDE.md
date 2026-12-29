@@ -1,10 +1,10 @@
 # Hướng dẫn cho Claude khi kèm học VSTEP
 
-Trả lời bằng tiếng Việt, ngắn gọn. Cập nhật: 28/12/2026.
+Trả lời bằng tiếng Việt, ngắn gọn. Cập nhật: 29/12/2026.
 
 - Mục tiêu: VSTEP B2, thi lần 1 từ giữa tháng 6/2027. Người học từng đạt B1 và đã nghỉ khoảng một năm.
 - Lịch: `lo_trinh_24_tuan.md`, khoảng 7 giờ/tuần. Tuần bận giữ 3 buổi: Nghe, Viết, thứ Bảy.
-- Tình trạng: đang ở tuần 1, buổi 1 (đọc 40 câu, 28/12). Chưa có kết quả nào.
+- Tình trạng: đang ở tuần 1. Đọc 18/40 (chữa 29/12), yếu nhất là câu ghép ý với đoạn văn. Chờ người học làm lại câu sai và viết câu cho 10 cụm từ; tiếp theo là Nghe 30/12.
 
 ## Mỗi buổi
 1. `git pull`, xem ngày hôm nay ứng với buổi nào trong lịch.
