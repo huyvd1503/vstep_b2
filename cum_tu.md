@@ -12,3 +12,9 @@
 | 29/12 | against my better judgment | dù biết là không nên | |
 | 29/12 | on the grounds that | với lý do là | |
 | 29/12 | be critical of | có cái nhìn phê phán về | |
+| 29/12 | mention the fact that | nhắc đến việc là | |
+| 29/12 | refuse a demand | từ chối một đòi hỏi | |
+| 29/12 | rarely argue | hiếm khi cãi nhau | |
+| 29/12 | ought to = should | nên | |
+| 29/12 | find out for oneself | tự mình tìm hiểu | |
+| 29/12 | the regularity of | mức độ đều đặn của | |
