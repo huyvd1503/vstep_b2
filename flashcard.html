@@ -1,0 +1,266 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Flashcard VSTEP B2</title>
+<style>
+:root{color-scheme:light dark;--nen:#f3f5f4;--the:#fff;--chu:#17211d;--phu:#5b6a63;--vien:#cfd8d3;--chinh:#17694a;--tren:#fff}
+@media(prefers-color-scheme:dark){:root{--nen:#121815;--the:#1c2521;--chu:#e8efeb;--phu:#9fb0a8;--vien:#35423c;--chinh:#6fcba3;--tren:#10201a}}
+*{box-sizing:border-box}
+body{margin:0;background:var(--nen);color:var(--chu);font:17px/1.5 system-ui,sans-serif}
+main{max-width:600px;margin:auto;padding:20px 16px}
+h1{font-size:1.25rem;margin:0 0 12px}
+.hang{display:flex;gap:10px;flex-wrap:wrap}
+.hang>*{flex:1 1 160px}
+select,button{font:inherit;color:inherit;background:var(--the);border:1px solid var(--vien);border-radius:8px;padding:10px 12px;min-height:46px}
+button{cursor:pointer}
+:focus-visible{outline:3px solid var(--chinh);outline-offset:2px}
+#tien{color:var(--phu);margin:14px 0 8px}
+#the{background:var(--the);border:1px solid var(--vien);border-radius:14px;min-height:310px;padding:28px 20px;display:flex;flex-direction:column;justify-content:center;text-align:center;gap:8px;cursor:pointer;overflow-wrap:anywhere}
+#the p{margin:0}
+.to{font-size:1.7rem;font-weight:650;line-height:1.25}
+.ipa{font-size:1.15rem;color:var(--phu)}
+.doc{font-size:1.15rem;color:var(--chinh);font-weight:600}
+.nghia{font-size:1.25rem;border-top:1px solid var(--vien);padding-top:12px;margin-top:6px!important}
+.nho{color:var(--phu)}
+#nut{margin-top:12px}
+.chinh{background:var(--chinh);color:var(--tren);border-color:var(--chinh);font-weight:600}
+[hidden]{display:none!important}
+</style>
+</head>
+<body>
+<main>
+<h1>Flashcard VSTEP B2</h1>
+<div class="hang">
+<select id="bo" aria-label="Chọn bộ thẻ"></select>
+<select id="chieu" aria-label="Chiều học"><option value="av">Anh → Việt</option><option value="va">Việt → Anh</option></select>
+</div>
+<p id="tien" aria-live="polite"></p>
+<div id="the" aria-live="polite"></div>
+<div class="hang" id="nut">
+<button id="nghe">Nghe đọc</button>
+<button id="lat" class="chinh">Lật thẻ</button>
+<button id="quen">Chưa nhớ</button>
+<button id="nho" class="chinh">Nhớ rồi</button>
+<button id="lai">Học lại bộ này</button>
+</div>
+<p class="nho">Phím tắt: Space lật thẻ, 1 chưa nhớ, 2 nhớ rồi, P nghe đọc. Thẻ nhớ được sẽ quay lại sau 1, 3 và 7 ngày. Tiến độ lưu trong trình duyệt của máy này.</p>
+</main>
+<script id="du-lieu" type="application/json">
+[
+ {
+  "ngay": "29/12",
+  "tu": "a chance conversation",
+  "ipa": "/ə tʃæns ˌkɑːnvərˈseɪʃn/",
+  "doc": "ờ chen-s can-vờ-SÂY-shần",
+  "nghia": "cuộc nói chuyện tình cờ",
+  "cau": ""
+ },
+ {
+  "ngay": "29/12",
+  "tu": "formerly",
+  "ipa": "/ˈfɔːrmərli/",
+  "doc": "PHO-mờ-li",
+  "nghia": "trước đây",
+  "cau": ""
+ },
+ {
+  "ngay": "29/12",
+  "tu": "high resolution",
+  "ipa": "/ˌhaɪ ˌrezəˈluːʃn/",
+  "doc": "hai re-zờ-LU-shần",
+  "nghia": "độ phân giải cao, nét",
+  "cau": ""
+ },
+ {
+  "ngay": "29/12",
+  "tu": "from a different perspective",
+  "ipa": "/frəm ə ˈdɪfrənt pərˈspektɪv/",
+  "doc": "phrầm ờ ĐÍP-rần-t pờ-SPÉC-tiv",
+  "nghia": "từ góc nhìn khác",
+  "cau": ""
+ },
+ {
+  "ngay": "29/12",
+  "tu": "an integral part of",
+  "ipa": "/ən ˈɪntɪɡrəl pɑːrt əv/",
+  "doc": "ần IN-tì-grồ pát ợv",
+  "nghia": "một phần không thể thiếu của",
+  "cau": ""
+ },
+ {
+  "ngay": "29/12",
+  "tu": "consist of",
+  "ipa": "/kənˈsɪst əv/",
+  "doc": "cần-SÍT-s-t ợv",
+  "nghia": "gồm có",
+  "cau": ""
+ },
+ {
+  "ngay": "29/12",
+  "tu": "eliminate the need for",
+  "ipa": "/ɪˈlɪmɪneɪt ðə niːd fər/",
+  "doc": "i-LI-mì-nêit đờ niđ phờ",
+  "nghia": "giúp không còn cần đến",
+  "cau": ""
+ },
+ {
+  "ngay": "29/12",
+  "tu": "against my better judgment",
+  "ipa": "/əˈɡenst maɪ ˈbetər ˈdʒʌdʒmənt/",
+  "doc": "ờ-GHEN-st mai BE-tờ JĂJ-mần-t",
+  "nghia": "dù biết là không nên",
+  "cau": ""
+ },
+ {
+  "ngay": "29/12",
+  "tu": "on the grounds that",
+  "ipa": "/ɑːn ðə ɡraʊndz ðət/",
+  "doc": "on đờ GRAO-nz đạt",
+  "nghia": "với lý do là",
+  "cau": ""
+ },
+ {
+  "ngay": "29/12",
+  "tu": "be critical of",
+  "ipa": "/bi ˈkrɪtɪkl əv/",
+  "doc": "bi CRÍ-tì-cồ ợv",
+  "nghia": "có cái nhìn phê phán về",
+  "cau": ""
+ },
+ {
+  "ngay": "29/12",
+  "tu": "mention the fact that",
+  "ipa": "/ˈmenʃn ðə fækt ðət/",
+  "doc": "MEN-shần đờ phéc-t đạt",
+  "nghia": "nhắc đến việc là",
+  "cau": ""
+ },
+ {
+  "ngay": "29/12",
+  "tu": "refuse a demand",
+  "ipa": "/rɪˈfjuːz ə dɪˈmænd/",
+  "doc": "ri-PHIU-z ờ đi-MEN-đ",
+  "nghia": "từ chối một đòi hỏi",
+  "cau": ""
+ },
+ {
+  "ngay": "29/12",
+  "tu": "rarely argue",
+  "ipa": "/ˈrerli ˈɑːrɡjuː/",
+  "doc": "RE-li A-ghiu",
+  "nghia": "hiếm khi cãi nhau",
+  "cau": ""
+ },
+ {
+  "ngay": "29/12",
+  "tu": "ought to = should",
+  "ipa": "/ˈɔːt tə/",
+  "doc": "O-t tờ",
+  "nghia": "nên",
+  "cau": ""
+ },
+ {
+  "ngay": "29/12",
+  "tu": "find out for oneself",
+  "ipa": "/faɪnd aʊt fər wʌnˈself/",
+  "doc": "phai-nđ ao-t phờ oăn-SEO-ph",
+  "nghia": "tự mình tìm hiểu",
+  "cau": ""
+ },
+ {
+  "ngay": "29/12",
+  "tu": "the regularity of",
+  "ipa": "/ðə ˌreɡjəˈlærəti əv/",
+  "doc": "đờ re-ghiờ-LE-rờ-ti ợv",
+  "nghia": "mức độ đều đặn của",
+  "cau": ""
+ },
+ {
+  "ngay": "29/12",
+  "tu": "ask for something",
+  "ipa": "/æsk fər ˈsʌmθɪŋ/",
+  "doc": "e-sk phờ SĂM-thinh",
+  "nghia": "xin, đòi cái gì (khác ask about = hỏi về)",
+  "cau": ""
+ },
+ {
+  "ngay": "29/12",
+  "tu": "their own + danh từ",
+  "ipa": "/ðer oʊn/",
+  "doc": "đe OUN",
+  "nghia": "… của riêng mình",
+  "cau": ""
+ }
+]
+</script>
+<script>
+const $ = id => document.getElementById(id);
+const THE = JSON.parse($("du-lieu").textContent), KHOA = "vstep-flashcard", CACH = [1, 3, 7];
+let luu = {};
+try { luu = JSON.parse(localStorage.getItem(KHOA)) || {}; } catch {}
+let hang = [], tong = 0, mo = false;
+
+const ngay = (them = 0) => {
+  const d = new Date(); d.setDate(d.getDate() + them);
+  return [d.getFullYear(), String(d.getMonth() + 1).padStart(2, "0"), String(d.getDate()).padStart(2, "0")].join("-");
+};
+const denHan = t => { const s = luu[t.tu]; return !s || (s.buoc <= CACH.length && s.han <= ngay()); };
+const thuoc = () => THE.filter(t => luu[t.tu]?.buoc > CACH.length).length;
+
+function boThe() {
+  const cu = $("bo").value || "han";
+  const ds = [["han", `Cần ôn hôm nay (${THE.filter(denHan).length})`]];
+  for (const n of [...new Set(THE.map(t => t.ngay))].reverse()) ds.push([n, `Từ ngày ${n} (${THE.filter(t => t.ngay === n).length})`]);
+  ds.push(["het", `Tất cả (${THE.length})`]);
+  $("bo").replaceChildren(...ds.map(([v, c]) => new Option(c, v)));
+  $("bo").value = cu;
+}
+function batDau() {
+  const b = $("bo").value;
+  hang = THE.filter(t => b === "het" || (b === "han" ? denHan(t) : t.ngay === b));
+  for (let i = hang.length - 1; i > 0; i--) { const j = Math.floor(Math.random() * (i + 1)); [hang[i], hang[j]] = [hang[j], hang[i]]; }
+  tong = hang.length; mo = false; ve();
+}
+function dong(lop, chu) { const p = document.createElement("p"); p.className = lop; p.textContent = chu; return p; }
+function ve() {
+  const t = hang[0], av = $("chieu").value === "av";
+  $("tien").textContent = t ? `Còn ${hang.length}/${tong} thẻ · đã thuộc ${thuoc()}/${THE.length}` : `Đã thuộc ${thuoc()}/${THE.length}`;
+  $("lat").hidden = !t || mo; $("quen").hidden = $("nho").hidden = !t || !mo;
+  $("nghe").hidden = !t || (!av && !mo) || !("speechSynthesis" in window);
+  $("lai").hidden = !!t || !tong;
+  if (!t) return $("the").replaceChildren(dong("to", tong ? "Xong bộ này!" : "Không có thẻ cần ôn"), dong("nho", tong ? "Mai quay lại ôn tiếp nhé." : "Chọn bộ khác ở trên nếu muốn ôn thêm."));
+  if (!mo) return $("the").replaceChildren(dong("to", av ? t.tu : t.nghia), dong("nho", av ? "Tự đọc to và nhớ nghĩa, rồi lật thẻ" : "Tự nói cụm tiếng Anh, rồi lật thẻ"));
+  $("the").replaceChildren(dong("to", t.tu), dong("ipa", t.ipa), dong("doc", t.doc), dong("nghia", t.nghia), ...(t.cau ? [dong("nho", t.cau)] : []));
+}
+function lat() { if (hang[0] && !mo) { mo = true; ve(); } }
+function cham(nho) {
+  if (!hang[0] || !mo) return;
+  const t = hang.shift(), s = luu[t.tu];
+  if (!nho) { luu[t.tu] = { buoc: 0, han: ngay() }; hang.push(t); }
+  else if (denHan(t)) { // ôn sớm thì không đẩy lịch
+    const buoc = (s?.buoc || 0) + 1;
+    luu[t.tu] = { buoc, han: ngay(CACH[buoc - 1] || 0) };
+  }
+  try { localStorage.setItem(KHOA, JSON.stringify(luu)); } catch {}
+  mo = false; boThe(); ve();
+}
+function nghe() {
+  if (!hang[0] || $("nghe").hidden) return;
+  const u = new SpeechSynthesisUtterance(hang[0].tu.split(/ [=+] /)[0]);
+  u.lang = "en-US"; u.rate = .85;
+  speechSynthesis.cancel(); speechSynthesis.speak(u);
+}
+$("the").onclick = $("lat").onclick = lat;
+$("quen").onclick = () => cham(false); $("nho").onclick = () => cham(true);
+$("nghe").onclick = nghe; $("lai").onclick = $("bo").onchange = batDau; $("chieu").onchange = () => { mo = false; ve(); };
+addEventListener("keydown", e => {
+  if (e.target.tagName === "SELECT" || e.ctrlKey || e.metaKey || e.altKey) return;
+  if (e.key === " " && e.target.tagName !== "BUTTON") { e.preventDefault(); lat(); }
+  else if (e.key === "1") cham(false); else if (e.key === "2") cham(true); else if (e.key.toLowerCase() === "p") nghe();
+});
+boThe(); batDau();
+</script>
+</body>
+</html>

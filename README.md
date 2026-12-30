@@ -7,6 +7,7 @@ Từ B1 cũ lên B2 trong 24 tuần (28/12/2026 – 13/6/2027), khoảng 7 giờ
 - [Tuần 1: chẩn đoán 4 kỹ năng](tuan_01/README.md)
 - [Sổ lỗi](so_loi.md)
 - [Cụm từ đã học](cum_tu.md)
+- [Flashcard](flashcard.html): tải repo về rồi mở bằng trình duyệt, ôn 5–10 phút mỗi ngày
 
 ## Bảng điểm
 
